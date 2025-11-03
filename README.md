@@ -1,9 +1,10 @@
 # 🌦️ WeatherAppInAndroidStudio
 
-An amazing **Weather App** built using **Android Studio** and powered by the **OpenWeather API**.
-It can fetch real-time weather updates for your **current location** or **any city worldwide**.
+An amazing **Weather App** built using **Android Studio** and powered by the **OpenWeather API**.  
+It can fetch real-time weather updates for your **current location** or **any city worldwide**.  
 The app features a **modern, responsive UI** designed for smooth performance and usability.
 
+---
 
 ## 🚀 Features
 
@@ -25,7 +26,7 @@ The app features a **modern, responsive UI** designed for smooth performance and
 
 ## ⚙️ How to Use
 
-1. Clone or download the repository:
+1. Clone or download the repository:  
    👉 [Weather-App-In-Android-Studio](https://github.com/Akash-kr-gupta/WeatherAppInAndroidStudio)
 2. Open the project in **Android Studio**.
 3. Let it build (takes a few minutes if it’s your first time).
@@ -36,7 +37,7 @@ The app features a **modern, responsive UI** designed for smooth performance and
 
 ## 🤝 Contributions
 
-Contributions are always welcome!
+Contributions are always welcome!  
 If you'd like to improve the app or add new features, feel free to fork the repo and submit a pull request.
 
 ---
@@ -49,7 +50,6 @@ If you want the APK file, raise an issue on this repository and drop your email 
 
 ## 📜 License
 
-```
 MIT License
 
 Copyright (c) 2025 Akash Kr. Gupta
@@ -71,12 +71,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-```
+
 
 ---
 
 **👨‍💻 Developed by:** [Akash Kr. Gupta](https://github.com/Akash-kr-gupta)
-
----
-
-Would you like me to make it even more **aesthetic for GitHub**, with badges (like “Made with Kotlin”, “OpenWeather API”, “MIT License”, etc.) and emojis for a professional touch?
