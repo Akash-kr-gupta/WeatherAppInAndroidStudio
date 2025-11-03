@@ -1,0 +1,27 @@
+# Android Studio
+.idea/
+.gradle/
+build/
+captures/
+local.properties
+
+# Gradle
+.gradle-cache/
+gradle/wrapper/caches/
+!gradle/wrapper/gradle-wrapper.properties
+!gradle/wrapper/gradle-wrapper.jar
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# APK / Build outputs
+*.apk
+*.aab
+*.dex
+*.class
+
+git rm -r --cached .
+git add .
+git commit -m "Applied standard Android .gitignore"
+git push -u origin main --force
